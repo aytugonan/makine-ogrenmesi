@@ -1,0 +1,11 @@
+# Kitaptaki deneylerin ve sayıların doğrulandığı Python ortamı (Python 3.13).
+# Kurulum: python -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+matplotlib==3.11.2
+statsmodels==0.15.0
+# PyTorch yalnızca Bölüm 21, 22, 23, 26 ve 29'da kullanılır. Kitaptaki değerler CPU derlemesiyle
+# üretilmiştir; CUDA derlemesinde Bölüm 22'nin GRU sonucu küçük farklılık gösterebilir.
+torch==2.10.0
